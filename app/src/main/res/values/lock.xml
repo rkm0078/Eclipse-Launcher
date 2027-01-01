@@ -1,0 +1,4 @@
+<resources>
+    <string name="lock_title">Eclipse Launcher · Double-tap to lock</string>
+    <string name="lock_explanation">Eclipse uses the screen lock policy only when you double-tap empty home screen space. You will need your PIN, pattern or password to unlock afterward.</string>
+</resources>
